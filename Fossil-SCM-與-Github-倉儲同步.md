@@ -1,0 +1,1 @@
+目前先保留在 Github 倉儲中的 _FOSSIL_, 至少可以保有完整的 Fossil SCM Wiki 相關版本檔案.
